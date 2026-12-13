@@ -1,4 +1,4 @@
-# 🛒 SauceDemo – Manual QA Test Suite
+# 🛒 Manual QA Test_SauceDemo 
 
 A comprehensive manual testing project for [SauceDemo](https://www.saucedemo.com) — a sample e-commerce web application by Sauce Labs, used for QA practice and portfolio demonstration.
 
